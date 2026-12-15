@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "talkcast-ai"
+version = "0.1.0"
+description = "Script + portrait reference -> talking-video production package: sentence timing, SSML, SRT subtitles, viseme-lite timeline, and SadTalker/Wav2Lip/MuseTalk job manifests."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ahmad Faraz Khan" }]
+keywords = ["talking-head", "lip-sync", "tts", "ssml", "subtitles", "viseme", "sadtalker", "wav2lip", "musetalk", "speech-ai"]
+dependencies = []
+
+[project.scripts]
+talkcast = "talkcast.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

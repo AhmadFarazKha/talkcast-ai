@@ -1,0 +1,4 @@
+# TalkCast AI core: no dependencies (Python 3.10+ standard library only).
+# Optional, only for scripts/run_demo.py demo media:
+# Pillow>=10
+# (plus a system ffmpeg install for the walkthrough MP4)
