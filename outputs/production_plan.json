@@ -1,0 +1,78 @@
+{
+  "tool": "TalkCast AI",
+  "honesty_note": "TalkCast prepares timing, SSML, subtitles, a viseme-lite approximation and backend job manifests. It does NOT synthesize voice or animate a face; a TTS engine and a lip-sync GPU backend do that.",
+  "portrait_reference": "portrait.jpg",
+  "words_per_minute": 150.0,
+  "word_count": 112,
+  "sentence_count": 6,
+  "estimated_duration_seconds": 50.6,
+  "viseme_event_count": 495,
+  "sentences": [
+    {
+      "index": 0,
+      "text": "Welcome to TalkCast, the small tool that turns a written script into a ready to render talking video package.",
+      "start": 0.0,
+      "end": 7.85,
+      "speaking_seconds": 7.6,
+      "internal_pause_seconds": 0.25,
+      "pause_after": 0.45,
+      "word_count": 19,
+      "duration": 7.85
+    },
+    {
+      "index": 1,
+      "text": "You bring two things: the words you want spoken, and one clear portrait photo.",
+      "start": 8.3,
+      "end": 14.5,
+      "speaking_seconds": 5.6,
+      "internal_pause_seconds": 0.6,
+      "pause_after": 0.45,
+      "word_count": 14,
+      "duration": 6.2
+    },
+    {
+      "index": 2,
+      "text": "TalkCast then splits your script into sentences, estimates how long each line will take to say, and builds the timing map for the whole video.",
+      "start": 14.95,
+      "end": 25.45,
+      "speaking_seconds": 10.0,
+      "internal_pause_seconds": 0.5,
+      "pause_after": 0.45,
+      "word_count": 25,
+      "duration": 10.5
+    },
+    {
+      "index": 3,
+      "text": "It writes SSML for your text to speech engine, subtitles with honest timestamps, and a mouth shape timeline you can preview before spending any GPU time.",
+      "start": 25.9,
+      "end": 36.8,
+      "speaking_seconds": 10.4,
+      "internal_pause_seconds": 0.5,
+      "pause_after": 0.45,
+      "word_count": 26,
+      "duration": 10.9
+    },
+    {
+      "index": 4,
+      "text": "Finally, it prepares job manifests for open lip sync backends like SadTalker, Wav2Lip, and MuseTalk.",
+      "start": 37.25,
+      "end": 44.0,
+      "speaking_seconds": 6.0,
+      "internal_pause_seconds": 0.75,
+      "pause_after": 0.45,
+      "word_count": 15,
+      "duration": 6.75
+    },
+    {
+      "index": 5,
+      "text": "Your voice engine speaks, the backend animates, and TalkCast keeps everything in sync.",
+      "start": 44.45,
+      "end": 50.15,
+      "speaking_seconds": 5.2,
+      "internal_pause_seconds": 0.5,
+      "pause_after": 0.45,
+      "word_count": 13,
+      "duration": 5.7
+    }
+  ]
+}

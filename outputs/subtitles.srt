@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:07,850
+Welcome to TalkCast, the small tool that turns a written script into a ready to render talking video package.
+
+2
+00:00:08,300 --> 00:00:14,500
+You bring two things: the words you want spoken, and one clear portrait photo.
+
+3
+00:00:14,950 --> 00:00:25,450
+TalkCast then splits your script into sentences, estimates how long each line will take to say, and builds the timing map for the whole video.
+
+4
+00:00:25,900 --> 00:00:36,800
+It writes SSML for your text to speech engine, subtitles with honest timestamps, and a mouth shape timeline you can preview before spending any GPU time.
+
+5
+00:00:37,250 --> 00:00:44,000
+Finally, it prepares job manifests for open lip sync backends like SadTalker, Wav2Lip, and MuseTalk.
+
+6
+00:00:44,450 --> 00:00:50,150
+Your voice engine speaks, the backend animates, and TalkCast keeps everything in sync.

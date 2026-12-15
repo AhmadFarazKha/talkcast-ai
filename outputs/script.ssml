@@ -1,0 +1,16 @@
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="en-US">
+  <prosody rate="100%">
+    <s>Welcome to TalkCast, the small tool that turns a written script into a ready to render talking video package.</s>
+    <break time="450ms"/>
+    <s>You bring two things: the words you want spoken, and one clear portrait photo.</s>
+    <break time="450ms"/>
+    <s>TalkCast then splits your script into sentences, estimates how long each line will take to say, and builds the timing map for the whole video.</s>
+    <break time="450ms"/>
+    <s>It writes SSML for your text to speech engine, subtitles with honest timestamps, and a mouth shape timeline you can preview before spending any GPU time.</s>
+    <break time="450ms"/>
+    <s>Finally, it prepares job manifests for open lip sync backends like SadTalker, Wav2Lip, and MuseTalk.</s>
+    <break time="450ms"/>
+    <s>Your voice engine speaks, the backend animates, and TalkCast keeps everything in sync.</s>
+    <break time="450ms"/>
+  </prosody>
+</speak>

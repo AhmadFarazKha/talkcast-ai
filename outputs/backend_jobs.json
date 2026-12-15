@@ -1,0 +1,41 @@
+[
+  {
+    "backend": "sadtalker",
+    "name": "SadTalker",
+    "repo": "https://github.com/OpenTalker/SadTalker",
+    "license_note": "Apache-2.0 (code); verify checkpoint terms upstream",
+    "input": "single portrait image + driven audio",
+    "strength": "expressive head pose + facial animation from one photo",
+    "portrait_reference": "portrait.jpg",
+    "audio_input": "voice.wav",
+    "requires": "NVIDIA GPU recommended; backend installed separately",
+    "command": "python inference.py --driven_audio voice.wav --source_image portrait.jpg --result_dir renders --enhancer gfpgan",
+    "status": "manifest only - not executed by TalkCast"
+  },
+  {
+    "backend": "wav2lip",
+    "name": "Wav2Lip",
+    "repo": "https://github.com/Rudrabha/Wav2Lip",
+    "license_note": "research / non-commercial restrictions on released weights; verify upstream before any commercial use",
+    "input": "face video or image + driven audio",
+    "strength": "accurate lip sync to arbitrary speech audio",
+    "portrait_reference": "portrait.jpg",
+    "audio_input": "voice.wav",
+    "requires": "NVIDIA GPU recommended; backend installed separately",
+    "command": "python inference.py --checkpoint_path checkpoints/wav2lip_gan.pth --face portrait.jpg --audio voice.wav --outfile renders/wav2lip.mp4",
+    "status": "manifest only - not executed by TalkCast"
+  },
+  {
+    "backend": "musetalk",
+    "name": "MuseTalk",
+    "repo": "https://github.com/TMElyralab/MuseTalk",
+    "license_note": "MIT (code); verify model-weight terms upstream",
+    "input": "portrait/video + driven audio, real-time capable",
+    "strength": "real-time lip sync at 30+ fps on a suitable GPU",
+    "portrait_reference": "portrait.jpg",
+    "audio_input": "voice.wav",
+    "requires": "NVIDIA GPU recommended; backend installed separately",
+    "command": "python -m scripts.inference --inference_config renders/musetalk_config.yaml --result_dir renders",
+    "status": "manifest only - not executed by TalkCast"
+  }
+]
